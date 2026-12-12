@@ -1,0 +1,28 @@
+PLAIN-LANGUAGE MEDICAL ASSISTANT - Doctoline AI PEP, Project 02
+================================================================
+
+Folders
+  medassist/      The app (Python + Streamlit), glossary, test questions, unit tests
+  report/         Final report (PDF + Word) and the scripts that made its charts
+  presentation/   10-minute slide deck (PowerPoint) with speaker notes and the demo video
+                  demo/demo.mp4 is the same video on its own (2 min); record_demo.py re-records it
+
+Run the app (Windows)
+  Double-click medassist/run_app.bat
+  or, in a terminal inside the medassist folder:
+      pip install -r requirements.txt
+      streamlit run app.py
+  Then open http://localhost:8501
+
+Check the results
+  python evaluate.py               (60 questions, 15 traps)
+  python evaluate.py --set holdout (30 new questions, 10 traps)
+  python -m pytest tests           (22 automatic tests)
+
+Before presenting
+  - Put your name on slide 1 and on the report cover.
+  - The demo is a video on slide 7: it starts by itself, click it to pause (PowerPoint 2016 or later).
+    If it does not play, slide 8 has the same screens as pictures.
+
+For information only - not medical advice.
+The glossary must be reviewed by a doctor before use with patients.
